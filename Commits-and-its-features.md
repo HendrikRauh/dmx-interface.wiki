@@ -5,7 +5,7 @@
 - Output 1 works only partially
     - Channel shift by 1 (e.g. input: channel 3 = output: channel 2)
     - Channel 2 works sometimes
-    - Channel 1 leads to a strange output on all channels
+    - Channel 1 leads to a [strange output on all channels](/images/dmx-channels-bug.webm)
 
 - Output 2 does not work
 
