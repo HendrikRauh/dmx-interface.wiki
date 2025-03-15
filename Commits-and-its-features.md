@@ -7,6 +7,8 @@
     - Channel 2 works sometimes
     - Channel 1 leads to a [strange output on all channels](images/dmx-channels-bug.webm)
 
-- Output 2 does not work
+- Output 2 works only sometimes
+    - Same problems as Output 1
+    - Really laggy, DMX-values get not always updated
 
 - Input not implemented/not possible with the current dmx library
