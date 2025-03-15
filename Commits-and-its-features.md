@@ -12,3 +12,11 @@
     - Really laggy, DMX-values get not always updated
 
 - Input not implemented/not possible with the current dmx library
+
+## [176a12a](https://github.com/HendrikRauh/dmx-interface/commit/176a12a9b3201f948914ac216e50cb3ff8ad2131)
+
+- Output 1 does not work
+- Output 2 works as intended
+
+- both inputs work partially
+    - the interface receives the DMX data but sending the data via ArtNet does not work
