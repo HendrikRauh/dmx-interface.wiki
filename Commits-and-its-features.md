@@ -18,5 +18,7 @@
 - Output 1 does not work
 - Output 2 works as intended
 
+- Setting `build_flags = -DCORE_DEBUG_LEVEL=0` does not work
+
 - both inputs work partially
     - the interface receives the DMX data but sending the data via ArtNet does not work
