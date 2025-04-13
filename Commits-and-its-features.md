@@ -22,3 +22,10 @@
 
 - both inputs work partially
     - the interface receives the DMX data but sending the data via ArtNet does not work
+
+## [e39c11c](https://github.com/HendrikRauh/dmx-interface/commit/e39c11c37c026452d634b359b6a952df510d54b5)
+
+> Minimal version, only with the dmx library
+
+- Both outputs work
+- Both inputs works
